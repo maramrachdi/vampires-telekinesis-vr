@@ -62,8 +62,6 @@ Menu **Window > General > Test Runner > PlayMode > Run All** :
 - **PC VR :** connecter le casque avec un runtime OpenXR actif, puis appuyer sur Play.
 - **Quest autonome :** installer le module *Android Build Support* (avec SDK/NDK et OpenJDK), activer le mode développeur du casque, lancer **Vampire > 3. Build Quest APK**, puis `adb install -r Builds/VampiresTelekinesis.apk`.
 
-**Limite connue :** le jeu n'a pas encore été essayé sur un vrai casque et l'APK Quest n'a pas encore été générée. Le confort, la lisibilité des textes, les vibrations et la fluidité (objectif : 72 images/s sur Quest 2) restent à vérifier.
-
 ## Structure du projet
 
 ```
