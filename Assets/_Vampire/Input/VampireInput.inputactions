@@ -1,0 +1,230 @@
+{
+  "name": "VampireInput",
+  "maps": [
+    {
+      "name": "Head",
+      "id": "708040ae-8b38-5c97-b028-b1ac7951e87b",
+      "actions": [
+        {
+          "name": "Position",
+          "type": "Value",
+          "id": "e9ce4663-b818-5e3c-8e10-a84b734236e7",
+          "expectedControlType": "Vector3",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "Rotation",
+          "type": "Value",
+          "id": "d989d6be-80e5-5bdb-8d12-5e88679933a3",
+          "expectedControlType": "Quaternion",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        }
+      ],
+      "bindings": [
+        {
+          "name": "",
+          "id": "fe3bc025-d1ce-5b77-be10-892293bb2c98",
+          "path": "<XRHMD>/centerEyePosition",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Position",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "b4fd386d-274e-54d4-89dc-73e442d86b12",
+          "path": "<XRHMD>/centerEyeRotation",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Rotation",
+          "isComposite": false,
+          "isPartOfComposite": false
+        }
+      ]
+    },
+    {
+      "name": "Left",
+      "id": "c7b2787b-3757-5bbb-825e-febbf81ea2bd",
+      "actions": [
+        {
+          "name": "Position",
+          "type": "Value",
+          "id": "836899bb-a989-576a-9cad-645d39635307",
+          "expectedControlType": "Vector3",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "Rotation",
+          "type": "Value",
+          "id": "d1964451-a034-5ea7-8023-789ba89571ab",
+          "expectedControlType": "Quaternion",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "Trigger",
+          "type": "Value",
+          "id": "3caba5f7-9592-572b-a86d-5422dd2f6079",
+          "expectedControlType": "Axis",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "Stick",
+          "type": "Value",
+          "id": "d036f921-247b-5193-a959-a066ac2b8c28",
+          "expectedControlType": "Vector2",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        }
+      ],
+      "bindings": [
+        {
+          "name": "",
+          "id": "e9189074-104d-5815-b801-0077c0ab756e",
+          "path": "<XRController>{LeftHand}/pointerPosition",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Position",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "72499c56-0e5f-55f9-a409-db0400e518cb",
+          "path": "<XRController>{LeftHand}/pointerRotation",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Rotation",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "a154d987-01f8-5734-a65a-67b06406b3f0",
+          "path": "<XRController>{LeftHand}/trigger",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Trigger",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "a8b70521-fe5f-57ea-9904-f32eec98e61c",
+          "path": "<XRController>{LeftHand}/{Primary2DAxis}",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Stick",
+          "isComposite": false,
+          "isPartOfComposite": false
+        }
+      ]
+    },
+    {
+      "name": "Right",
+      "id": "79f07cb5-5cf1-5727-a3b3-6a3aa3027178",
+      "actions": [
+        {
+          "name": "Position",
+          "type": "Value",
+          "id": "91f880ac-ea7d-51b5-a558-86146ee50ef1",
+          "expectedControlType": "Vector3",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "Rotation",
+          "type": "Value",
+          "id": "128df26a-0dad-5929-ba4b-8f2fd6126f0c",
+          "expectedControlType": "Quaternion",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "Trigger",
+          "type": "Value",
+          "id": "aa9cc292-ead8-58a5-9409-4ec660afb409",
+          "expectedControlType": "Axis",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        },
+        {
+          "name": "Stick",
+          "type": "Value",
+          "id": "5957f785-6488-5395-9135-d4f4786047e4",
+          "expectedControlType": "Vector2",
+          "processors": "",
+          "interactions": "",
+          "initialStateCheck": true
+        }
+      ],
+      "bindings": [
+        {
+          "name": "",
+          "id": "f7faf695-50fa-51b0-a46e-6d9c97c57a04",
+          "path": "<XRController>{RightHand}/pointerPosition",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Position",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "9cfa2e9e-ad7d-51b8-b63e-76a31abe47a1",
+          "path": "<XRController>{RightHand}/pointerRotation",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Rotation",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "4bdc702d-d5fe-599c-b8af-9615984869dc",
+          "path": "<XRController>{RightHand}/trigger",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Trigger",
+          "isComposite": false,
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "05abc4f7-22de-5684-a2f1-5834a3b96a96",
+          "path": "<XRController>{RightHand}/{Primary2DAxis}",
+          "interactions": "",
+          "processors": "",
+          "groups": "",
+          "action": "Stick",
+          "isComposite": false,
+          "isPartOfComposite": false
+        }
+      ]
+    }
+  ],
+  "controlSchemes": []
+}

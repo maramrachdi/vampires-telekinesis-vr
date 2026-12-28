@@ -1,0 +1,3 @@
+{ "name": "VampireTelekinesis.Editor", "rootNamespace": "VampireTelekinesis.EditorTools",
+  "references": ["VampireTelekinesis", "Unity.InputSystem", "Unity.XR.CoreUtils", "Unity.XR.Interaction.Toolkit", "Unity.XR.Management", "Unity.XR.Management.Editor", "Unity.XR.OpenXR", "Unity.XR.OpenXR.Editor", "Unity.XR.OpenXR.Features.MetaQuestSupport", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime", "UnityEngine.UI"],
+  "includePlatforms": ["Editor"] }

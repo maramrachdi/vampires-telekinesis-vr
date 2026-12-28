@@ -1,0 +1,3 @@
+{ "name": "VampireTelekinesis", "rootNamespace": "VampireTelekinesis",
+  "references": ["Unity.InputSystem", "Unity.XR.CoreUtils", "Unity.XR.Interaction.Toolkit", "UnityEngine.UI"],
+  "autoReferenced": true }
